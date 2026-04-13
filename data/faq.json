@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How do I update my invoice address?",
+    "keywords": ["invoice", "billing", "address", "tax"],
+    "answer": "To update your invoice address, open Billing Settings, edit Company Details, and save before the next invoice is generated."
+  },
+  {
+    "question": "How can I download old invoices?",
+    "keywords": ["invoice", "receipt", "billing history", "download"],
+    "answer": "Go to Billing > Invoices, choose the invoice date, and click Download PDF."
+  },
+  {
+    "question": "How do I change my payment method?",
+    "keywords": ["payment", "card", "billing", "credit card"],
+    "answer": "In Billing Settings, open Payment Methods, add a new card, then set it as default."
+  },
+  {
+    "question": "How do I reset my API key?",
+    "keywords": ["api", "key", "security", "rotate"],
+    "answer": "Navigate to Developer Settings > API Keys, create a new key, then revoke the old key after updating integrations."
+  },
+  {
+    "question": "Where is the webhook documentation?",
+    "keywords": ["webhook", "docs", "documentation", "events"],
+    "answer": "Webhook docs are in the Integrations section of the docs site, including payload schemas and retry behavior."
+  },
+  {
+    "question": "Do you provide Python SDK examples?",
+    "keywords": ["python", "sdk", "examples", "quickstart"],
+    "answer": "Yes. The quickstart docs include Python SDK examples for authentication, requests, and error handling."
+  }
+]
